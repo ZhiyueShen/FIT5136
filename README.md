@@ -91,3 +91,8 @@ For open source projects, say how it is licensed.
 
 ## Project status
 If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+
+Yi Tong	Scrum Master	Facilitates daily stand-ups, sprint planning, ensures Agile practices are followed, Implements authentication ,Administrative Management.
+Zhiyue Shen	Product Owner	Manages requirements, liaises with stakeholders, prioritises product backlog, Implements Appointment Scheduling and Booking.
+Xiaoyang Bi	Software Engineer 	 Implements Status Dashboard.
+Xin Shi	Software Engineer 	Designs Patient Profile and Appointment Management.
